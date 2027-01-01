@@ -1,0 +1,7 @@
+- ESP32 DevKit
+- ESP32-CAM
+- HC-SR04 ultrasonic sensor
+- 1k and 2k resistors (ECHO divider)
+- L298N motor driver
+- DC motors and chassis
+- Battery pack

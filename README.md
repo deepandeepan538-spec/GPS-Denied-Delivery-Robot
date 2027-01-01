@@ -1,2 +1,1 @@
-# GPS-Denied-Delivery-Robot
-ESP32 delivery robot prototype that follows a timed indoor route without GPS and stops for obstacles using an ultrasonic sensor.
+Add real photos here: project_setup.jpg and working_model.jpg
